@@ -1,5 +1,5 @@
 
-package Abstractas;
+package Abstractas.Figuras;
 
 public class Rombo extends Figura {
 

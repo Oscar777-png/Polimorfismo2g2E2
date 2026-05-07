@@ -1,7 +1,7 @@
 
 package Test;
 
-import Abstractas.GestorFigura;
+import Abstractas.Figuras.GestorFigura;
 import EntradaSalida.JOption1;
 
 public class TestFiguras {

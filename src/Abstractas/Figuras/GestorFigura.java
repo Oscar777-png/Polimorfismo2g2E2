@@ -1,5 +1,5 @@
 
-package Abstractas;
+package Abstractas.Figuras;
 
 import EntradaSalida.JOption1;
 import java.util.ArrayList;
