@@ -232,4 +232,67 @@ public class JOption1 {
                 JOptionPane.YES_NO_OPTION, JOptionPane.QUESTION_MESSAGE);
         return resp;
     }
+
+    public static String puestoAdministrativo()
+    {
+        String lista[] = {
+                "Gerente de Recursos Humanos",
+                "Gerente de diseño y desarrollo",
+                "Gerente de Marketing",
+                "Gerente de ventas",
+                "Gerente de servicios"
+        };
+
+        String opcion = (String) JOptionPane.showInputDialog(
+                null,
+                "Selecciona un color:",
+                "COLORES",
+                JOptionPane.QUESTION_MESSAGE,
+                null,
+                lista,
+                lista[0]
+        );
+
+        return opcion;
+    }
+    public static String puestoMecanico()
+    {
+        String lista[] = {
+                "Tecnico Automotriz I",
+                "Tecnico Automotriz II",
+                "Tecnico Automotriz II"
+        };
+
+        String opcion = (String) JOptionPane.showInputDialog(
+                null,
+                "Selecciona un color:",
+                "COLORES",
+                JOptionPane.QUESTION_MESSAGE,
+                null,
+                lista,
+                lista[0]
+        );
+
+        return opcion;
+    }
+    public static String puestoVendedor()
+    {
+        String lista[] = {
+                "Vendedor Junior",
+                "Vendedor Master",
+                "Vendedor Senior"
+        };
+
+        String opcion = (String) JOptionPane.showInputDialog(
+                null,
+                "Selecciona un color:",
+                "COLORES",
+                JOptionPane.QUESTION_MESSAGE,
+                null,
+                lista,
+                lista[0]
+        );
+
+        return opcion;
+    }
 }
